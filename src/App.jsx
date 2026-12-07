@@ -1,21 +1,26 @@
-import Button from "./components/Button"
-import Input from "./components/Input"
-
+import './App.css'
+import { Routes, Route } from 'react-router-dom'
+import Home from './pages/Home'
+import LogIn from './pages/LogIn'
+import Register from './pages/Register'
+import Products from './pages/Products'
+import Card from './pages/Card'
+import NotFounded from './pages/NotFounded'
 
 
 function App() {
 
-  const OnClickEvent = () => {
-    console.log("Button clicked")
-  }
-  const onChangeInput = () => {
-    console.log("Input changed: ");
-  }
+
   return (
-    <div>
-      <h1>Hello, World!</h1>
-      <Button type="button" onClick={OnClickEvent}/>
-      <Input id="1" placeholder="Enter your name" label="Name" type="name"  onChange={onChangeInput}/>
+    <div className='flex min-h-screen flex-col bg-slate-50 text-slate-900'>
+      <Routes>
+        <Route path='/' element={<Home />} />
+        <Route path='/login' element={<LogIn />} />
+        <Route path='/register' element={<Register />} />
+        <Route path='/products' element={<Products />} />
+        <Route path='/card' element={<Card />} />
+        <Route path='*' element={<NotFounded />} />
+      </Routes>
     </div>
   )
 }
