@@ -1,0 +1,126 @@
+{
+  "users": [
+    {
+      "id": "-LYmiUwbQw0"
+    },
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "confirmPassword": "",
+      "id": "DDZ7DPKnBW8"
+    },
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "confirmPassword": "",
+      "id": "JRrdPed6MSQ"
+    },
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "confirmPassword": "",
+      "id": "stuOfFl_s7Q"
+    },
+    {
+      "name": "Xhenis Krasniqi",
+      "email": "xheniskrasniqi26@gmail.com",
+      "password": "11234567890",
+      "confirmPassword": "12345678",
+      "id": "Da_0SoGOHcg"
+    },
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "id": "cQbGnUpjU_I"
+    },
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "id": "FuEM5CidK2I"
+    },
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "id": "GuR5_yyrMpA"
+    },
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "id": "U_M_RxbgDHY"
+    },
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "id": "bYoSbI8v72U"
+    },
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "id": "Rs7m2FeANkM"
+    },
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "id": "2J0JaFhT1uk"
+    },
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "id": "s76AoQ92ClU"
+    },
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "id": "k2dZWSMOz4A"
+    },
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "id": "nc8t9eBubtc"
+    },
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "id": "5v8m6K3fvOA"
+    },
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "id": "E3zMog33A64"
+    },
+    {
+      "name": "Xhenis Krasniqi",
+      "email": "xheniskrasniqi26@gmail.com",
+      "password": "1234567812",
+      "id": "xH-ogfbe2AY"
+    },
+    {
+      "name": "Xhenis Krasniqi",
+      "email": "xheniskrasniqi26@gmail.com",
+      "password": "1234567891234567890-",
+      "id": "CiuISDUG-bE"
+    },
+    {
+      "name": "Xhenis Krasniqi",
+      "email": "xheniskrasniqi26@gmail.com",
+      "password": "1234567891234567890-",
+      "id": "RKw05tzu5ZU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
