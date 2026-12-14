@@ -4,8 +4,9 @@ import Home from './pages/Home'
 import LogIn from './pages/LogIn'
 import Register from './pages/Register'
 import Products from './pages/Products'
-import Card from './pages/Card'
+import Card from './pages/Cart'
 import NotFounded from './pages/NotFounded'
+import NavBar from './components/NavBar'
 
 
 function App() {
@@ -13,6 +14,7 @@ function App() {
 
   return (
     <div className='flex min-h-screen flex-col bg-slate-50 text-slate-900'>
+      <NavBar />
       <Routes>
         <Route path='/' element={<Home />} />
         <Route path='/login' element={<LogIn />} />
